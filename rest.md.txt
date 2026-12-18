@@ -1,0 +1,61 @@
+app.GET("/", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "Fetch the product and return the names of the product"
+  });
+});
+app.POST("/" , (req , res) => {
+    res.status(200).json({
+        success: true,
+        message: "the order 17 is removed"
+    });
+});
+app.GET("/", (req , return)) => {
+    res.status(200).json({
+        success: true,
+        message: "shipped"
+    });
+}
+app.POST("/" , (req , return)) => {
+    res.status(200).json({
+        success: fail,
+        message:"new product has been updated"
+    });
+};
+app.POST("/" (req , res)) => {
+    res.status(200).json({
+        error: fail,
+        message:"return 500 with an error"
+    });
+};
+app.GET("/" (req , res)) => {
+    res.status(200).json({
+        error: fail,
+        message:"order 9999 is invalid "
+    });
+};
+app.PUT("/" (req , res)) => {
+    res.status(200).json({
+        product: 5,
+        success: true,
+        message:"the price have been updated to 19.99"
+    });
+};
+app.GET("/" (products , category , shoes)) => {
+    res.status(200).json({
+        success: true,
+        message:"the product has been updated in the shoe category"
+    });
+};
+app.POST("/" (req , res)) => {
+    res.status(200).json({
+        success: true,
+        message:"customer with the mail id is already registered"
+    });
+};
+app.delete((req, res) => {
+  res.status(404).json({
+    success: false,
+    message: "Route not found"
+  });
+});
