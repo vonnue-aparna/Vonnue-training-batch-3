@@ -1,0 +1,17 @@
+{
+    "name": "Vonnue-training-batch-3",
+    "version":"1:0:0",
+    "description":"push-up",
+    "minutes": "5-minutes",
+    "category": "weight loss",
+
+
+    "lists":[],
+    "categories":[],
+    "delete": "id",
+    "total"  : "total minutes the workout",
+    "add":"new workouts ",
+    "list":"list of workout that been done"
+
+}
+
